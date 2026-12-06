@@ -22,6 +22,7 @@ Every model listed here has been printed, not just simulated.
 | **[Whiteboard Caddy](whiteboard-stand/)** | Classroom desk caddy for lap whiteboards, markers and erasers | 244 × 159 × 94 mm | 7–12 h · ~350 g PETG · no supports | ✅ Printed and in use |
 | **[Whiteboard Caddy (3-eraser)](whiteboard-stand-3-eraser/)** | Variant with a third eraser bay and no carry handle | 244 × 159 × 94 mm | 7–12 h · ~380 g PETG · no supports | ✅ Printed |
 | **[Socket Organizer](socket-organizer/)** | Modular snap-together socket holder for metric and SAE sockets, 3/8" and 1/2" drive | 30–40 × 51 × 19 mm per template | ~10–25 min/template · up to ~20 g each · no supports | ✅ Printed |
+| **[Yeti Candy Bowl](yeti-candy-bowl/)** | Two-colour white-and-blue abominable-snowman candy bowl | 154 × 155 × 110 mm | 11 h+ · ~300 g PETG (est.) · multi-material · no supports | ✅ Printed |
 
 ---
 
@@ -70,6 +71,22 @@ text tool. Pieces are small, and several fit on one plate with no supports.
 
 ---
 
+### [Yeti Candy Bowl](yeti-candy-bowl/)
+
+<img src="yeti-candy-bowl/images/yeti-candy-bowl.png" alt="Yeti candy bowl" width="560">
+
+An abominable-snowman candy bowl in white and blue. Shaggy fur tufts with
+frosted blue tips crown the rim, a blue face mask with white eyes and a toothy
+grin is inlaid flush into the front, and two blue feet stick out at the base.
+All the colour is inlaid, so the wall stays smooth and nothing overhangs.
+
+Holds **about 1.3 litres of wrapped candy**. Prints in one piece, upright, no
+supports, on a multi-material printer.
+
+[Details and print files →](yeti-candy-bowl/README.md)
+
+---
+
 ## Safety
 
 These are files, not finished products. A printed part is only as good as the
@@ -80,6 +97,8 @@ judging whether what comes off your bed is fit for the job.
   or broken-off pieces are a choking hazard for young children.
 - **Not food-safe.** FDM prints have layer lines that trap bacteria and are not
   safe for food, drink or anything that goes in a mouth, whatever the filament.
+  The candy bowl is for **individually wrapped candy only** — never loose
+  sweets, and don't wash it in a dishwasher (PLA warps).
 - **Check before loading.** Inspect prints for weak layer adhesion or cracks
   before putting weight on them, and re-check parts that get handled hard.
 - **Mind the material.** PLA softens in a hot car or a sunny window. The models
