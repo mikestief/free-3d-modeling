@@ -22,7 +22,7 @@ Every model listed here has been printed, not just simulated.
 | **[Whiteboard Caddy](whiteboard-stand/)** | Classroom desk caddy for lap whiteboards, markers and erasers | 244 × 159 × 94 mm | 7–12 h · ~350 g PETG · no supports | ✅ Printed and in use |
 | **[Whiteboard Caddy (3-eraser)](whiteboard-stand-3-eraser/)** | Variant with a third eraser bay and no carry handle | 244 × 159 × 94 mm | 7–12 h · ~380 g PETG · no supports | ✅ Printed |
 | **[Socket Organizer](socket-organizer/)** | Modular snap-together socket holder for metric and SAE sockets, 3/8" and 1/2" drive | 30–40 × 51 × 19 mm per template | ~10–25 min/template · up to ~20 g each · no supports | ✅ Printed |
-| **[Yeti Candy Bowl](yeti-candy-bowl/)** | Two-colour white-and-blue abominable-snowman candy bowl | 154 × 155 × 110 mm | 11 h+ · ~300 g PETG (est.) · multi-material · no supports | ✅ Printed |
+| **[Yeti Candy Bowl](yeti-candy-bowl/)** | Two-colour white-and-blue abominable-snowman candy bowl | 154 × 155 × 110 mm | ~7.5 h · ~189 g PETG · multi-material · no supports | ✅ Printed |
 
 ---
 

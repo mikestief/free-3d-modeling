@@ -142,29 +142,35 @@ setting as saved. Only the plate thumbnails go stale.
 
 ### Reference slice
 
-**v1 — 3 mm wall, 2 wall loops** (the first print described above; v2's solid
-wall uses more filament and time — re-slice for current numbers). Bambu Studio, Bambu Lab X2D, PETG
-Basic, 0.4 mm nozzle, standard flow:
+**v2 — 4 mm wall, 5 wall loops (current).** Bambu Studio, Bambu Lab X2D, PETG
+Basic, 0.4 mm nozzle, 0.20 mm Standard, standard flow. Filament grouping puts
+white (slot 2) on the main nozzle and blue (slot 4) on the auxiliary nozzle:
 
 | | |
 |---|---|
-| Filament | **182.07 g** — 60.56 m |
-| Model printing time | 10 h 41 m |
-| Total time | **10 h 46 m** |
+| Filament | **188.58 g** — 62.72 m |
+| Total time | **7 h 26 m** |
+| Filament changes | 0 — each colour has its own nozzle |
+| Cost estimate | 2.64, at the price set in the filament profile |
+
+Bambu Studio reports that the two-nozzle grouping saves 169 g of filament and
+351 filament changes against a single-nozzle printer. On a single-nozzle
+multi-material printer (AMS on one nozzle, MMU) expect roughly double the
+filament, most of it purge and prime tower, and a much longer print. Setting
+`tuft_tip_blue` to `False` removes every colour change above the face
+(z 93–110 mm), the easiest way to cut that.
+
+**v1 — 3 mm wall, 2 wall loops** (the flimsy first print), for comparison:
+
+| | |
+|---|---|
+| Filament | 182.07 g — 60.56 m (154.03 g white, 28.04 g blue, incl. 43.44 g prime tower) |
+| Total time | 10 h 46 m |
 | Filament changes | 351 |
-| Cost estimate | 2.55, at the price set in the filament profile |
 
-| Filament | Model | Prime tower | Total |
-|---|---|---|---|
-| Blue (slot 3) | 11.50 g | 16.53 g | 28.04 g |
-| White (slot 5) | 127.13 g | 26.90 g | 154.03 g |
-| **Total** | **138.64 g** | **43.44 g** | **182.07 g** |
-
-The slice uses less than the generator's ~215 g solid-volume estimate because
-infill is 15 %, not solid. Nearly a quarter of the filament (43 g) goes into
-the prime tower — the cost of 351 colour changes. Setting `tuft_tip_blue` to
-`False` removes every change above the face (z 93–110 mm), the easiest way to
-cut that waste.
+The v2 wall is solid where v1 was mostly sparse infill, yet v2 weighs about
+the same and prints over 3 hours faster: v1 was sliced with both colours on
+one nozzle, so its 351 changes cost 43 g of prime tower and the swap time.
 
 ---
 
