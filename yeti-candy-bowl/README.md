@@ -19,7 +19,7 @@ changer) for the two colours.
 | Material | ~189 g PETG (62.7 m), white and blue together |
 | Supports | None |
 | Bed needed | 160 × 160 mm or larger, multi-material |
-| Status | ✅ Printed — current 4 mm solid-wall version |
+| Status | ✅ Printed |
 
 ## Print these
 

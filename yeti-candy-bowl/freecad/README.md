@@ -4,19 +4,12 @@ Two-colour abominable-snowman candy bowl, **~1.3 L**, white body with blue
 inlaid face, pupils, mouth, feet and frosted rim tufts.
 
 Generated parametrically by [`build_yeti_bowl.py`](build_yeti_bowl.py) in
-FreeCAD. **Printed** — the current 4 mm solid-wall version. Licensed MIT — see
+FreeCAD. **Printed.** Licensed MIT — see
 [LICENSE](../../LICENSE); free for personal and commercial use.
 
 The yeti is an original design, not any particular film or TV character.
 
 Size: **154 × 155 × 110 mm**, white 194 cm³ + blue 17 cm³ solid.
-
-### Print history
-
-| Version | Wall | Result |
-|---|---|---|
-| v1 | 3.0 mm, 2 wall loops | Printed. Colours registered cleanly — face, eyes, teeth, feet and tuft tips all crisp, no bleed. But the wall was mostly 15 % sparse infill between two thin perimeters: it flexed when squeezed and light showed through the white PETG. |
-| v2 | **4.0 mm, 5 wall loops** | Current files. Printed great. Wall is 3.65 mm measured normal to the flare. |
 
 ---
 
@@ -126,8 +119,8 @@ These are the settings saved in
 |---------|-------|
 | Printer | Bambu Lab X2D, 0.4 mm nozzle |
 | Process | 0.20mm Standard @BBL X2D |
-| Filament | Bambu PETG Basic — white on the bowl, blue (#001489) on the inlays |
-| Wall loops | **5** — fills the 4 mm wall solid. v1 used 2, which left the wall mostly sparse infill: flimsy and see-through |
+| Filament | Bambu PETG Basic — white on the bowl, blue on the inlays |
+| Wall loops | **5** — fills the 4 mm wall solid, so it is stiff and opaque in white PETG |
 | Top / bottom layers | 5 / 3 |
 | Infill | 15 % grid |
 | Supports | **None** — print upright as oriented |
@@ -142,7 +135,7 @@ setting as saved. Only the plate thumbnails go stale.
 
 ### Reference slice
 
-**v2 — 4 mm wall, 5 wall loops (current).** Bambu Studio, Bambu Lab X2D, PETG
+Bambu Studio, Bambu Lab X2D, PETG
 Basic, 0.4 mm nozzle, 0.20 mm Standard, standard flow. Filament grouping puts
 white (slot 2) on the main nozzle and blue (slot 4) on the auxiliary nozzle:
 
@@ -159,18 +152,6 @@ multi-material printer (AMS on one nozzle, MMU) expect roughly double the
 filament, most of it purge and prime tower, and a much longer print. Setting
 `tuft_tip_blue` to `False` removes every colour change above the face
 (z 93–110 mm), the easiest way to cut that.
-
-**v1 — 3 mm wall, 2 wall loops** (the flimsy first print), for comparison:
-
-| | |
-|---|---|
-| Filament | 182.07 g — 60.56 m (154.03 g white, 28.04 g blue, incl. 43.44 g prime tower) |
-| Total time | 10 h 46 m |
-| Filament changes | 351 |
-
-The v2 wall is solid where v1 was mostly sparse infill, yet v2 weighs about
-the same and prints over 3 hours faster: v1 was sliced with both colours on
-one nozzle, so its 351 changes cost 43 g of prime tower and the swap time.
 
 ---
 

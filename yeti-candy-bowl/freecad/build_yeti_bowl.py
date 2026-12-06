@@ -77,9 +77,10 @@ PARAMS = {
     "profile": [(52.0, 0.0), (61.0, 20.0), (69.0, 45.0),
                 (74.0, 72.0), (76.5, 100.0)],
     "body_h":         100.0,   # height of the solid rim, below the tufts
-    "wall_t":         4.0,     # horizontal wall thickness. 3.0 printed
-                               # flimsy and see-through in white PETG with
-                               # 2 wall loops; 4.0 + 5 wall loops is solid
+    "wall_t":         4.0,     # horizontal wall thickness. Pair with 5
+                               # wall loops (BAMBU_SETTINGS) so it prints
+                               # solid; thinner walls on sparse infill flex
+                               # and let light through white PETG
     "floor_t":        3.0,     # floor thickness
     "floor_fillet":   10.0,    # inside floor-to-wall round, easy to scoop
 
@@ -532,8 +533,8 @@ def export_all(doc, objs, stem):
 # settings, then kept in step with the geometry by refresh_bambu_project().
 BAMBU_PROJECT = "yeti_bowl_x2d_petg.3mf"
 BAMBU_SETTINGS = {
-    # 2 loops left the 3 mm wall of the first print mostly sparse infill:
-    # flexible and see-through in white PETG. 5 loops fills a 4 mm wall.
+    # 5 loops fill the 4 mm wall solid; fewer leave it mostly sparse infill,
+    # flexible and see-through in white PETG.
     "wall_loops": "5",
 }
 
