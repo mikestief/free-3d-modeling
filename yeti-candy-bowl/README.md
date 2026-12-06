@@ -15,11 +15,11 @@ changer) for the two colours.
 | | |
 |---|---|
 | Size | 154 × 155 × 110 mm |
-| Print time | v1 sliced at 10 h 46 m on a Bambu X2D (0.20 mm Standard); the current 4 mm wall takes longer |
-| Material | v1: ~182 g PETG (154 g white, 28 g blue, incl. 43 g prime tower). The current 4 mm solid wall adds roughly 120 g of white, ~300 g total (estimate from geometry) |
+| Print time | 7 h 26 m on a Bambu X2D (0.20 mm Standard, white and blue on separate nozzles) |
+| Material | ~189 g PETG (62.7 m), white and blue together |
 | Supports | None |
 | Bed needed | 160 × 160 mm or larger, multi-material |
-| Status | ✅ Printed — current 4 mm solid-wall version |
+| Status | ✅ Printed |
 
 ## Print these
 
