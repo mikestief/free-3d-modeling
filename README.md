@@ -23,6 +23,7 @@ Every model listed here has been printed, not just simulated.
 | **[Whiteboard Caddy (3-eraser)](whiteboard-stand-3-eraser/)** | Variant with a third eraser bay and no carry handle | 244 × 159 × 94 mm | 7–12 h · ~380 g PETG · no supports | ✅ Printed |
 | **[Socket Organizer](socket-organizer/)** | Modular snap-together socket holder for metric and SAE sockets, 3/8" and 1/2" drive | 30–40 × 51 × 19 mm per template | ~10–25 min/template · up to ~20 g each · no supports | ✅ Printed |
 | **[Yeti Candy Bowl](yeti-candy-bowl/)** | Two-colour white-and-blue abominable-snowman candy bowl | 154 × 155 × 110 mm | ~7.5 h · ~189 g PETG · multi-material · no supports | ✅ Printed |
+| **[Maglite 4D Wall Holder](maglite-4d-wall-holder/)** | Screw-free wall holder for a 4-D-cell Maglite, mounted with Command strips | 72 × 138 × 59 mm | ~1.75 h · ~44 g PETG · no supports | ✅ Printed |
 
 ---
 
@@ -87,6 +88,23 @@ supports, on a multi-material printer.
 
 ---
 
+### [Maglite 4D Wall Holder](maglite-4d-wall-holder/)
+
+<img src="maglite-4d-wall-holder/images/maglite-4d-wall-holder.png" alt="Maglite 4D wall holder" width="560">
+
+A one-piece wall holder for a full-size flashlight that goes up with Command
+adhesive strips instead of screws. The head rests in a lipped cup, and a U
+cradle lower on the same plate stops it swinging. The weight only pulls straight down
+the wall, the direction the strips are rated for. Lift it 15 mm and it comes
+out the front.
+
+Holds **one 4-D-cell Maglite** on **4 Command Large strips**. Prints in one
+piece, on its back, no supports.
+
+[Details and print files →](maglite-4d-wall-holder/README.md)
+
+---
+
 ## Safety
 
 These are files, not finished products. A printed part is only as good as the
@@ -101,6 +119,10 @@ judging whether what comes off your bed is fit for the job.
   sweets, and don't wash it in a dishwasher (PLA warps).
 - **Check before loading.** Inspect prints for weak layer adhesion or cracks
   before putting weight on them, and re-check parts that get handled hard.
+- **Adhesive mounts can let go.** Strip ratings assume a clean, smooth,
+  painted wall at room temperature. They don't hold on wallpaper, textured
+  or fresh paint, brick, or in damp or hot places. Hang wall-mounted models
+  where a fall won't land on anyone, and wait the full hour before loading.
 - **Mind the material.** PLA softens in a hot car or a sunny window. The models
   here specify PETG where heat or toughness matters — substitute knowingly.
 
